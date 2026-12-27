@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://github.com/noxlak"><img src="https://img.shields.io/badge/Focus-AppSec%20%26%20AI%20Agents-00C853?style=flat-square&logo=shield&logoColor=white" alt="Focus" /></a>
   <a href="https://github.com/noxlak?tab=repositories"><img src="https://img.shields.io/badge/Methodology-OWASP%20%7C%20PTES-161b22?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" /></a>
-  <a href="mailto:pthan2032@gmail.com"><img src="https://img.shields.io/badge/Email-pthan2032%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 ---
@@ -47,8 +46,4 @@ I build **autonomous AI security skills**, penetration testing workflows, and pr
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=noxlak&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00c853&icon_color=00c853" alt="noxlak GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noxlak&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00c853" alt="noxlak top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=noxlak&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00c853&fire=00c853&currStreakLabel=00c853" alt="noxlak GitHub streak" />
 </div>
